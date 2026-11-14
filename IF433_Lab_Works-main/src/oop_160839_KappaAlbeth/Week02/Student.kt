@@ -1,3 +1,5 @@
+package oop_160839_KappaAlbeth.Week02
+
 class Student(
     val name: String,
     val nim: String,
